@@ -2,7 +2,7 @@ Welcome to the lczero-training wiki!
 
 This pages serves to documents my experiments with value_focus, and in particular the new parameter [value_focus_max](https://github.com/LeelaChessZero/lczero-training/pull/164).
 
-First things first, here is the net [69722_vf2](http://hansekbrand.se/temp/69722_value_focus_v2.gz). Testing of this net showed that it was much better at finding tactics than its stem net 69722. But improved sense for tactics never was my hope for value focused training, I hoped for generally improved value head, or more technically precise: better scaling with more nodes and the experiments with value_focus_max below is an attempt at achieving that.
+First things first, here is the net [69722_vf2](http://hansekbrand.se/temp/69722_value_focus_v2.gz), which was produced using a much lower value of `value_focus_min` than what is used in the main leela training. Testing of this net showed that it was much better at finding tactics than its stem net 69722. But improved sense for tactics never was my hope for value focused training, I hoped for generally improved value head, or more technically precise: better scaling with more nodes and the experiments with value_focus_max below is an attempt at achieving that.
 
 
 | experiment nr | value_focus_max | net | yaml |
