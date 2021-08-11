@@ -15,3 +15,5 @@ First things first, here is the net [69722_vf2](http://hansekbrand.se/temp/69722
 | 7  | 0.4 | ||
 
 Notes: #3 was created before value_focus_max was a yaml-parameter, and it used SKIP=10. The other ones all have the default SKIP=32. If #3 turns out to be good, I'll redo #3 with SKIP=32. (Not that I expect SKIP=10 to be a problem, or an advantage, since value_focus_min is as low as 0.11, but for consistency).
+
+vf2 and #0 both has the same value_focus configuration, but they differ in number of steps, vf2 had 7.200 steps while #0, and all the other experimental nets have only 500 steps. vf2 is superior to #0. Once the best configuration of value_focus_max is found, a longer run with that configuration will be done.
