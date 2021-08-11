@@ -13,6 +13,8 @@ First things first, here is the net [69722_vf2](http://hansekbrand.se/temp/69722
 | 5  | 0.6 | [[http://hansekbrand.se/temp/69722_value_focus_v5.gz]] | [[http://hansekbrand.se/temp/t60_5.yaml]] |
 | 6  | 0.5 | [[http://hansekbrand.se/temp/69722_value_focus_v6.gz]] | [[http://hansekbrand.se/temp/t60_6.yaml]] |
 | 7  | 0.4 | [[http://hansekbrand.se/temp/69722_value_focus_v7.gz]] | [[http://hansekbrand.se/temp/t60_7.yaml]] |
+| 8  | 0.7 | ||
+
 
 Notes: #3 was created before value_focus_max was a yaml-parameter, and it used SKIP=10. The other ones all have the default SKIP=32. If #3 turns out to be good, I'll redo #3 with SKIP=32. (Not that I expect SKIP=10 to be a problem, or an advantage, since value_focus_min is as low as 0.11, but for consistency).
 
