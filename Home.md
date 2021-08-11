@@ -7,7 +7,7 @@ This pages serves to documents my experiments with value_focus, and in particula
 | 0  | 1.0 | [[http://hansekbrand.se/temp/69722_value_focus_v0.gz]] | [[http://hansekbrand.se/temp/t60_0.yaml]] |
 | 3  | 0.3 | [[http://hansekbrand.se/temp/69722_value_focus_v3.gz]] | [[http://hansekbrand.se/temp/t60_3.yaml]] |
 | 4  | 0.8 | [[http://hansekbrand.se/temp/69722_value_focus_v4.gz]] | [[http://hansekbrand.se/temp/t60_4.yaml]] |
-| 5  | 0.6 | ||
+| 5  | 0.6 | [[http://hansekbrand.se/temp/69722_value_focus_v5.gz]] | [[http://hansekbrand.se/temp/t60_5.yaml]] |
 | 6  | 0.5 | ||
 | 7  | 0.4 | ||
 
