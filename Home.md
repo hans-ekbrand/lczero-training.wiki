@@ -28,10 +28,11 @@ Another way to get composition of training data that bias the tactical positions
 
 | experiment nr | value_focus_slope | net | yaml | 
 | -------------:|----------------:|-----|------|
-| 9  | 1.0 |
-| 10  | 0.3 | 
-| 11  | 0.8 | 
-| 12  | 0.6 | 
-| 13  | 0.5 | 
-| 14  | 0.4 | 
-| 15  | 0.7 | 
+| 9  | 1.5 |
+| 10  | 2.0 | 
+| 11  | 3.0 | 
+| 12  | 4.0 | 
+| 13  | 1.5 | 
+| 14  | 2.0 | 
+| 15  | 3.0 | 
+| 16  | 4.0 | 
