@@ -14,8 +14,8 @@ Due to an error (too small shufflebuffer, thanks to Tinker for spotting the erro
 | 4  | 0.8 | [[http://hansekbrand.se/temp/69722_value_focus_v4.gz]] | [[http://hansekbrand.se/temp/t60_4.yaml]] | done |
 | 5  | 0.6 | [[http://hansekbrand.se/temp/69722_value_focus_v5.gz]] | [[http://hansekbrand.se/temp/t60_5.yaml]] | done |
 | 6  | 0.5 | [[http://hansekbrand.se/temp/69722_value_focus_v6.gz]] | [[http://hansekbrand.se/temp/t60_6.yaml]] | done |
-| 7  | 0.4 | [[http://hansekbrand.se/temp/69722_value_focus_v7.gz]] | [[http://hansekbrand.se/temp/t60_7.yaml]] | training |
-| 8  | 0.7 | [[http://hansekbrand.se/temp/69722_value_focus_v8.gz]] | [[http://hansekbrand.se/temp/t60_8.yaml]] | to be trained |
+| 7  | 0.4 | [[http://hansekbrand.se/temp/69722_value_focus_v7.gz]] | [[http://hansekbrand.se/temp/t60_7.yaml]] | done |
+| 8  | 0.7 | [[http://hansekbrand.se/temp/69722_value_focus_v8.gz]] | [[http://hansekbrand.se/temp/t60_8.yaml]] | training |
 
 
 Notes: vf2 and #0 both has the same value_focus configuration, but they differ in number of steps, vf2 had 7.200 steps while #0, and all the other experimental nets have only 1000 steps (that is all the retrained nets, the old ones have 500 steps).
