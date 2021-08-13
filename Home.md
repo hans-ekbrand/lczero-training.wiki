@@ -4,6 +4,8 @@ This pages serves to documents my experiments with value_focus, and in particula
 
 First things first, here is the net [69722_vf2](http://hansekbrand.se/temp/69722_value_focus_2.gz), which was produced using a much lower value of `value_focus_min` than what is used in the main leela training. Testing of this net showed that it was much better at finding tactics than its stem net 69722. But improved sense for tactics never was my hope for value focused training, I hoped for generally improved value head, or more technically precise: better scaling with more nodes and the experiments with `value_focus_max` below is an attempt at achieving that.
 
+## Value_focus_max
+
 Due to an error (too small shufflebuffer, thanks to Tinker for spotting the error) I am retraining these nets. While I'm at it, I also increase the number of steps per net, since testing showed that 500 steps is not enough to saturate even the net with value_focus_max=1 (ie, the most agressive value focus setting). I expect new nets to be available within a day.
 
 
@@ -19,3 +21,17 @@ Due to an error (too small shufflebuffer, thanks to Tinker for spotting the erro
 
 
 Notes: vf2 and #0 both has the same value_focus configuration, but they differ in number of steps, vf2 had 7.200 steps while #0, and all the other experimental nets have only 1000 steps (that is all the retrained nets, the old ones have 500 steps).
+
+## value_focus_slope
+
+Another way to get composition of training data that bias the tactical positions (which tend to have extreme Q-deltas) is to increase the slope. This is slightly counterintuitively, you might think that it would have the opposite effect, but the raw distribution of Q-deltas is _very_ skewed, so by multiplying the lower Q-deltas by some factor, their sheer numbers will "push out" the positions with extreme Q-deltas (such positions are relatively rare). For #9 - #12, value_focus_min = 0.11 (same as above), while for #13 - #16, value_focus_min will be 0.0.
+
+| experiment nr | value_focus_slope | net | yaml | 
+| -------------:|----------------:|-----|------|
+| 9  | 1.0 |
+| 10  | 0.3 | 
+| 11  | 0.8 | 
+| 12  | 0.6 | 
+| 13  | 0.5 | 
+| 14  | 0.4 | 
+| 15  | 0.7 | 
