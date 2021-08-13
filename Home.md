@@ -24,7 +24,7 @@ Notes: vf2 and #0 both has the same value_focus configuration, but they differ i
 
 ## value_focus_slope
 
-Another way to get a composition of training data that relax bias towards tactical positions (which tend to have extreme Q-deltas) is to increase the slope. This is slightly counterintuitive, you might think, as I did, that it would have the opposite effect, but the raw distribution of Q-deltas is _very_ skewed, so by multiplying the lower Q-deltas by some factor, their sheer numbers will "push out" the positions with extreme Q-deltas (such positions are relatively rare). For #9 - #12, value_focus_min = 0.11 (same as above), while for #13 - #16, value_focus_min will be 0.0.
+Another way to get a composition of training data that relax bias towards tactical positions (which tend to have extreme Q-deltas) is to increase the slope. This is slightly counterintuitive, you might think, as I did, that it would have the opposite effect, but the raw distribution of Q-deltas is _very_ skewed, so by multiplying the lower Q-deltas by some factor, increasing the probability of them to be included will "push out" the positions with extreme Q-deltas (such positions are relatively rare). For #9 - #12, value_focus_min = 0.11 (same as above), while for #13 - #16, value_focus_min will be 0.0.
 
 | experiment nr | value_focus_slope | net | yaml | 
 | -------------:|----------------:|-----|------|
