@@ -1,10 +1,12 @@
 Welcome to the lczero-training wiki!
 
-This pages serves to documents my experiments with value_focus, and in particular the new parameter [value_focus_max](https://github.com/LeelaChessZero/lczero-training/pull/164).
+This pages serves to documents my experiments with value_focus.
 
 First things first, here is the net [69722_vf2](http://hansekbrand.se/temp/69722_value_focus_2.gz), which was produced using a much lower value of `value_focus_min` than what is used in the main leela training. Testing of this net showed that it was much better at finding tactics than its stem net 69722. But improved sense for tactics never was my hope for value focused training, I hoped for generally improved value head, or more technically precise: better scaling with more nodes and the experiments with `value_focus_max` below is an attempt at achieving that.
 
-## Value_focus_max
+## [value_focus_max](https://github.com/LeelaChessZero/lczero-training/pull/164)
+
+value_focus_max is a parameter that sets ceiling on the probability of inclusion into training for positions from training data. The idea is to counter the bias towards tactical positions that unrestricted value focus otherwise might lead to.
 
 Due to an error (too small shufflebuffer, thanks to Tinker for spotting the error) I am retraining these nets. While I'm at it, I also increase the number of steps per net, since testing showed that 500 steps is not enough to saturate even the net with value_focus_max=1 (ie, the most agressive value focus setting). I expect new nets to be available within a day.
 
