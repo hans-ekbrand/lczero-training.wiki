@@ -13,8 +13,8 @@ Due to an error (too small shufflebuffer, thanks to Tinker for spotting the erro
 | 3  | 0.3 | [[http://hansekbrand.se/temp/69722_value_focus_v3.gz]] | [[http://hansekbrand.se/temp/t60_3.yaml]] | done |
 | 4  | 0.8 | [[http://hansekbrand.se/temp/69722_value_focus_v4.gz]] | [[http://hansekbrand.se/temp/t60_4.yaml]] | done |
 | 5  | 0.6 | [[http://hansekbrand.se/temp/69722_value_focus_v5.gz]] | [[http://hansekbrand.se/temp/t60_5.yaml]] | done |
-| 6  | 0.5 | [[http://hansekbrand.se/temp/69722_value_focus_v6.gz]] | [[http://hansekbrand.se/temp/t60_6.yaml]] | training |
-| 7  | 0.4 | [[http://hansekbrand.se/temp/69722_value_focus_v7.gz]] | [[http://hansekbrand.se/temp/t60_7.yaml]] | to be trained |
+| 6  | 0.5 | [[http://hansekbrand.se/temp/69722_value_focus_v6.gz]] | [[http://hansekbrand.se/temp/t60_6.yaml]] | done |
+| 7  | 0.4 | [[http://hansekbrand.se/temp/69722_value_focus_v7.gz]] | [[http://hansekbrand.se/temp/t60_7.yaml]] | training |
 | 8  | 0.7 | [[http://hansekbrand.se/temp/69722_value_focus_v8.gz]] | [[http://hansekbrand.se/temp/t60_8.yaml]] | to be trained |
 
 
