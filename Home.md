@@ -8,18 +8,16 @@ First things first, here is the net [69722_vf2](http://hansekbrand.se/temp/69722
 
 value_focus_max is a parameter that sets ceiling on the probability of inclusion into training for positions from training data. The idea is to counter the bias towards tactical positions that unrestricted value focus otherwise might lead to.
 
-Due to an error (too small shufflebuffer, thanks to Tinker for spotting the error) I am retraining these nets. While I'm at it, I also increase the number of steps per net, since testing showed that 500 steps is not enough to saturate even the net with value_focus_max=1 (ie, the most agressive value focus setting). I expect new nets to be available within a day.
 
-
-| experiment nr | value_focus_max | net | yaml | status |
-| -------------:|----------------:|-----|------|--------|
-| 0  | 1.0 | [[http://hansekbrand.se/temp/69722_value_focus_v0.gz]] | [[http://hansekbrand.se/temp/t60_0.yaml]] | done |
-| 3  | 0.3 | [[http://hansekbrand.se/temp/69722_value_focus_v3.gz]] | [[http://hansekbrand.se/temp/t60_3.yaml]] | done |
-| 4  | 0.8 | [[http://hansekbrand.se/temp/69722_value_focus_v4.gz]] | [[http://hansekbrand.se/temp/t60_4.yaml]] | done |
-| 5  | 0.6 | [[http://hansekbrand.se/temp/69722_value_focus_v5.gz]] | [[http://hansekbrand.se/temp/t60_5.yaml]] | done |
-| 6  | 0.5 | [[http://hansekbrand.se/temp/69722_value_focus_v6.gz]] | [[http://hansekbrand.se/temp/t60_6.yaml]] | done |
-| 7  | 0.4 | [[http://hansekbrand.se/temp/69722_value_focus_v7.gz]] | [[http://hansekbrand.se/temp/t60_7.yaml]] | done |
-| 8  | 0.7 | [[http://hansekbrand.se/temp/69722_value_focus_v8.gz]] | [[http://hansekbrand.se/temp/t60_8.yaml]] | done |
+| experiment nr | value_focus_max | net | yaml | 
+| -------------:|----------------:|-----|------|
+| 0  | 1.0 | [[http://hansekbrand.se/temp/69722_value_focus_v0.gz]] | [[http://hansekbrand.se/temp/t60_0.yaml]] | 
+| 3  | 0.3 | [[http://hansekbrand.se/temp/69722_value_focus_v3.gz]] | [[http://hansekbrand.se/temp/t60_3.yaml]] | 
+| 4  | 0.8 | [[http://hansekbrand.se/temp/69722_value_focus_v4.gz]] | [[http://hansekbrand.se/temp/t60_4.yaml]] | 
+| 5  | 0.6 | [[http://hansekbrand.se/temp/69722_value_focus_v5.gz]] | [[http://hansekbrand.se/temp/t60_5.yaml]] | 
+| 6  | 0.5 | [[http://hansekbrand.se/temp/69722_value_focus_v6.gz]] | [[http://hansekbrand.se/temp/t60_6.yaml]] | 
+| 7  | 0.4 | [[http://hansekbrand.se/temp/69722_value_focus_v7.gz]] | [[http://hansekbrand.se/temp/t60_7.yaml]] | 
+| 8  | 0.7 | [[http://hansekbrand.se/temp/69722_value_focus_v8.gz]] | [[http://hansekbrand.se/temp/t60_8.yaml]] | 
 
 
 Notes: vf2 and #0 both has the same value_focus configuration, but they differ in number of steps, vf2 had 7.200 steps while #0, and all the other experimental nets have only 1000 steps (that is all the retrained nets, the old ones have 500 steps).
@@ -30,8 +28,8 @@ Another way to get a composition of training data that relax bias towards tactic
 
 | experiment nr | value_focus_slope | net | yaml | 
 | -------------:|----------------:|-----|------|
-| 9  | 1.5 |
-| 10  | 2.0 | 
+| 9   | 1.5 | [[http://hansekbrand.se/temp/69722_value_focus_v9.gz]] | [[http://hansekbrand.se/temp/t60_9.yaml]] | 
+| 10  | 2.0 | [[http://hansekbrand.se/temp/69722_value_focus_v10.gz]] | [[http://hansekbrand.se/temp/t60_10.yaml]] | 
 | 11  | 3.0 | 
 | 12  | 4.0 | 
 | 13  | 1.5 | 
