@@ -31,7 +31,7 @@ Another way to get a composition of training data that relax bias towards tactic
 | 9   | 1.5 | [[http://hansekbrand.se/temp/69722_value_focus_v9.gz]] | [[http://hansekbrand.se/temp/t60_9.yaml]] | 
 | 10  | 2.0 | [[http://hansekbrand.se/temp/69722_value_focus_v10.gz]] | [[http://hansekbrand.se/temp/t60_10.yaml]] | 
 | 11  | 3.0 | [[http://hansekbrand.se/temp/69722_value_focus_v11.gz]] | [[http://hansekbrand.se/temp/t60_11.yaml]] | 
-| 12  | 4.0 | 
+| 12  | 4.0 | [[http://hansekbrand.se/temp/69722_value_focus_v12.gz]] | [[http://hansekbrand.se/temp/t60_12.yaml]] |
 | 13  | 1.5 | 
 | 14  | 2.0 | 
 | 15  | 3.0 | 
