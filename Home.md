@@ -25,7 +25,7 @@ Notes: vf2 and #0 both has the same value_focus configuration, but they differ i
 ### performance
 At low nodes some of these nets outperform all other tested nets, e.g. vfmax=0.8 has the current record @1500 NPM vs Stockfish (marginally better than vf2, even though it was trained fewer steps). OTOH vfmax=0.3 performed rather bad @1500 NPM vs Stockfish, which means 1.000 steps is enough to show some differences between nets trained with different values on vfmax.
 
-A round-robin @1000 NPM with a balanced book indicated that vfmax=0.46 should be optimal, but later testing at @10.000 on a unbalanced book could not distinguish the performance of vfmax=0.4 from vfmax=1.0. It seems that either the performance of these net differ in balanced vs unbalanced positions, or they do not scale well (with the default leela settings).
+A round-robin @1000 NPM with a balanced book indicated that vfmax=0.46 should be optimal, but later testing at @10.000 on a unbalanced book could not distinguish the performance of vfmax=0.4 from vfmax=1.0. It seems that either the performance of these nets differ in balanced vs unbalanced positions, or they do not scale well (with the default leela settings).
 
 I am currently running a long training pass (7200 steps) with vfmax=0.46, and after that I'll do another one with vfmax=0.7.
 
