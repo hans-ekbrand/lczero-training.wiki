@@ -20,7 +20,14 @@ value_focus_max is a parameter that sets ceiling on the probability of inclusion
 | 8  | 0.7 | [[http://hansekbrand.se/temp/69722_value_focus_v8.gz]] | [[http://hansekbrand.se/temp/t60_8.yaml]] | 
 
 
-Notes: vf2 and #0 both has the same value_focus configuration, but they differ in number of steps, vf2 had 7.200 steps while #0, and all the other experimental nets have only 1000 steps (that is all the retrained nets, the old ones have 500 steps).
+Notes: vf2 and #0 both has the same value_focus configuration, but they differ in number of steps, vf2 had 7.200 steps while #0, and all the other experimental nets have only 1000 steps.
+
+### performance
+At low nodes some of these nets outperform all other tested nets, e.g. vfmax=0.8 has the current record @1500 NPM vs Stockfish (marginally better than vf2, even though it was trained fewer steps). OTOH vfmax=0.3 performed rather bad @1500 NPM vs Stockfish, which means 1.000 steps is enough to show some differences between nets trained with different values on vfmax.
+
+A round-robin @1000 NPM with a balanced book indicated that vfmax=0.46 should be optimal, but later testing at @10.000 on a unbalanced book could not distinguish the performance of vfmax=0.4 from vfmax=1.0. It seems that either the performance of these net differ in balanced vs unbalanced positions, or they do not scale well (with the default leela settings).
+
+I am currently running a long training pass (7200 steps) with vfmax=0.46, and after that I'll do another one with vfmax=0.7.
 
 ## value_focus_slope
 
