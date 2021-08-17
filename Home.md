@@ -29,6 +29,12 @@ A round-robin @1000 NPM with a balanced book indicated that vfmax=0.46 should be
 
 I am currently running a long training pass (7200 steps) with vfmax=0.46, and after that I'll do another one with vfmax=0.7.
 
+| experiment nr | value_focus_max | net | yaml | 
+| -------------:|----------------:|-----|------|
+| 17  | 0.46 | [[http://hansekbrand.se/temp/69722_value_focus_v17.gz]] | [[http://hansekbrand.se/temp/t60_17.yaml]] | 
+| 18  | 0.7 | 
+
+
 ## value_focus_slope
 
 Another way to get a composition of training data that relax bias towards tactical positions (which tend to have extreme Q-deltas) is to increase the slope. This is slightly counterintuitive, you might think, as I did, that it would have the opposite effect, but the raw distribution of Q-deltas is _very_ skewed, so by multiplying the lower Q-deltas by some factor, increasing the probability of them to be included will "push out" the positions with extreme Q-deltas (such positions are relatively rare). For #9 - #12, value_focus_min = 0.11 (same as above), while for #13 - #16, value_focus_min will be 0.0.
