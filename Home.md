@@ -32,7 +32,7 @@ I am currently running a long training pass (7200 steps) with vfmax=0.46, and af
 | experiment nr | value_focus_max | net | yaml | 
 | -------------:|----------------:|-----|------|
 | 17  | 0.46 | [[http://hansekbrand.se/temp/69722_value_focus_v17.gz]] | [[http://hansekbrand.se/temp/t60_17.yaml]] | 
-| 18  | 0.7 | 
+| 18  | 0.7 | [[http://hansekbrand.se/temp/69722_value_focus_v18.gz]] | [[http://hansekbrand.se/temp/t60_18.yaml]] |
 
 
 ## value_focus_slope
@@ -49,3 +49,4 @@ Another way to get a composition of training data that relax bias towards tactic
 | 14  | 2.0 | [[http://hansekbrand.se/temp/69722_value_focus_v14.gz]] | [[http://hansekbrand.se/temp/t60_14.yaml]] |
 | 15  | 3.0 | [[http://hansekbrand.se/temp/69722_value_focus_v15.gz]] | [[http://hansekbrand.se/temp/t60_15.yaml]] |
 | 16  | 4.0 | [[http://hansekbrand.se/temp/69722_value_focus_v16.gz]] | [[http://hansekbrand.se/temp/t60_16.yaml]] |
+| 19  | 0.5 | [[http://hansekbrand.se/temp/69722_value_focus_v19.gz]] | [[http://hansekbrand.se/temp/t60_19.yaml]] |
