@@ -12,4 +12,4 @@ R-mobility makes a distinction about moves that ends the game and the score assi
 3. three-fold repetions (engines can use a short cut here and count two-fold repetitions as game ending moves to spare repeated calculations)
 4. The 50th move since a pawn was moved or a piece was captured.
 
-Check mate and stale mate also defines the score 1-0 and 0.75-0.25 respectively, but for the other two game ending moves, one has to reconstruct the game history between the end of the game and the last "zeroing" move, ie the last move prior to the game ending move that reset the 50 move rule. 
+Check mate and stale mate also defines the score 1-0 and 0.75-0.25 respectively, but for the other two game ending moves, one has to reconstruct the game history between the end of the game and the last "zeroing" move, ie the last move prior to the game ending move that reset the 50 move rule. Once that reconstruction is done, there is just confusing to keep position that appeared *after* the position that determined the outcome, so discard those before saving training data to disk.
